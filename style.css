@@ -1,0 +1,252 @@
+*{
+    margin : 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f3;
+    color: #333333;
+}
+header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    z-index: 1000;
+    background-color: #f4f8f3;
+}
+.logo{
+    font-size: 24px;
+    color: #245c43;
+}
+span{
+    color: #efdf23;
+    
+
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+nav a{
+    text-decoration: none;
+    color: #333333;
+    border-bottom: 3px solid transparent;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+nav a:hover{
+    color: #245c43;
+    transition: 0.3s ease;
+    border-bottom: 3px solid #245c43 ;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 8%;
+    gap: 40px;
+    min-height: 100vh
+}
+.hero-1{
+    flex: 1;
+}
+.hero h2{
+    font-size: 42px;
+    color: #3bbe07;
+    margin-bottom: 20px;
+}
+.webkit{
+    color: transparent;
+    -webkit-text-stroke: 2px #167240;
+}
+.hero p{
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+.hero img{
+    width: 45%;
+    border-radius: 50%;
+    border: 2px solid #efdf23;
+}
+.btn-1, .btn-2{
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btn-1{
+    background-color: #245c43;
+    color: white;
+    border: 2px solid #245c43;
+}
+.btn-2{
+    background-color: transparent;
+    color: #245c43;
+    border:2px solid #245c43;
+}
+.btn-1:hover, .btn-2:hover{
+    transform: translateY(-3px);
+
+}
+.fonction{
+    padding: 80px 8%;
+    text-align: center;
+
+}
+.fonction h2{
+    font-size: 32px;
+    color: #167240;
+    margin-bottom: 40px;
+}
+.fonction p{
+    margin-bottom: 40px;
+}
+.fonc{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+}
+.fonc-1{
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: transform 0.4s ease;
+    border: 1px solid #e8eee8;
+}
+.fonc-1:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(36,92,67,0.15);
+}
+.fonc-1 img{
+    width: 50px;
+    height: 50px;
+    background-color: #e8f2e9;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    transition: transform 0.4s ease;
+    padding: 8px;
+
+    
+}
+.fonc-1:hover img{
+    transform: scale(1.15) rotate(5deg);
+    background-color: #3bbe07;
+}
+.fonc-1 h3{
+    color: #245c43;
+    margin-bottom: 15px;
+}
+.fonc-1 p{
+    color: #555555;
+    line-height: 1.6;
+}
+@keyframes apparition{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.fonc-1{
+    animation: apparition 0.8s ease forwards;
+}
+.fonc-1:nth-child(2){
+    animation-delay: 0.2s;
+}
+.fonc-1:nth-child(3){
+    animation-delay: 0.4s;
+}
+.comment{
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #e4dd98;
+}
+.comment h2{
+    font-size: 32px;
+    color: #167240;
+    margin-bottom: 15px;
+}
+.comment .intro{
+    color: #555;
+    margin-bottom: 45px;
+    line-height: 1.7;
+}
+.etapes{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    align-items: center;
+    gap: 20px;
+    text-align: left;
+}
+.etape{
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    transition: all 0.3s ease;
+}
+.etape:hover{
+    transform: translateX(8px);
+    box-shadow: 0 8px 20px rgba(36,92,67,0.12);
+}
+.etape span{
+    display: inline-block;
+    color: #245c43;
+    background-color: #efdf23;
+    padding: 8px 12px;
+    border-radius: 50%;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.etape h3{
+    color: #245c43;
+    margin-bottom: 10px;
+}
+.etape p{
+    color: #555;
+    line-height: 1.6;
+}
+.etapes-image img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.0.1);
+    transition: transform 0.4s ease;
+}
+.etapes-image img:hover{
+    transform: scale(1.03) rotate(-5deg);
+}
+.etapes .pic{
+    width: 300px;
+    object-fit: cover;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.0.1);
+    transition: transform 0.4s ease;
+    margin-left: 50px;
+    background-color: #245c43;
+    border-radius: 50%;
+}
+.etapes .pic:hover{
+    transform: scale(1.03) rotate(5deg);
+}
+.conseil{
+    font-size: 20px;
+    line-height: 1.5;
+    font-weight: 200;
+    
+}
+.gar{
+    color: #167240;
+}
